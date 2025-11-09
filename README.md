@@ -23,6 +23,14 @@ uv add --dev ruff
 uv run ruff check .
 ```
 
+```bash
+uv run ruff check --fix .
+```
+
+```bash
+uv run ruff format .
+```
+
 ### Sync
 
 ```bash
