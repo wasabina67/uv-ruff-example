@@ -28,3 +28,23 @@ uv run ruff check .
 ```bash
 uv sync
 ```
+
+### Activate venv (if not using `uv run`)
+
+```bash
+source .venv/bin/activate
+```
+
+```bash
+python main.py
+```
+
+```bash
+deactivate
+```
+
+## Run
+
+```bash
+uv run python main.py
+```
